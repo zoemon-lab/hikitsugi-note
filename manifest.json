@@ -1,0 +1,27 @@
+{
+  "name": "ヒキツギノート｜年度末の引き継ぎ",
+  "short_name": "ヒキツギノート",
+  "description": "学級担任・校務分掌・行事・教科・部活動の引き継ぎを、項目に沿って書きもれなく残せます。印刷・Markdown・ファイルで渡せます。データは端末の中だけ。",
+  "id": "/hikitsugi-note/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f8a3c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
